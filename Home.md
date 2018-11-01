@@ -11,4 +11,5 @@
 ***
 
 
-* [安装](https://github.com/never615/laravel-admin-enhance/wiki/install)
+* [安装](https://github.com/never615/laravel-admin-enhance/wiki/%E5%AE%89%E8%A3%85)
+* [翻译](https://github.com/never615/laravel-admin-enhance/wiki/%E7%BF%BB%E8%AF%91)
