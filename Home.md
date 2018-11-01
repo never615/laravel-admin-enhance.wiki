@@ -7,3 +7,8 @@
 * 日志记录支持阿里云日志（需要引入easy-tool库）
 * 一些扩展组件,包括已有的一些组件的增强
 * 数据导入功能
+
+***
+
+
+* [安装](https://github.com/never615/laravel-admin-enhance/wiki/install)
