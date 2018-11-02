@@ -6,35 +6,9 @@
             $tools->append(new ImportButton());
         });
 ```
-3. 创建对应导入任务的处理者,如:
-```
-class TestImporter implements \Mallto\Admin\Domain\Import\ImportHandlerInterface {
+3. 创建对应导入任务的处理者,继承`\Mallto\Admin\Domain\Import\BaseImportHandler`.
+导入记录会把上传的文件上传到`config("admin.upload.private_disk")`,所以默认的BaseImportHandler会从这里读文件.
 
-
-    /**
-     * 导入任务处理
-     *
-     * @param \Mallto\Admin\Data\ImportRecord $importRecord
-     * @return mixed
-     */
-    public function handle($importRecord)
-    {
-        // TODO: Implement handle() method.
-    }
-
-    /**
-     * 导入的队列任务执行失败的时候会触发
-     *
-     * @param  \Mallto\Admin\Data\ImportRecord $record
-     * @param null                             $exception
-     * @return mixed
-     */
-    public function fail($record, $exception = null)
-    {
-        // TODO: Implement fail() method.
-    }
-}
-```
 
 
 在`http://domain/admin/import_records`模块可以创建任务和查看任务记录,导入任务会创建到import_records表中.
