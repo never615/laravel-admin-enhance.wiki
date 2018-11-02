@@ -19,4 +19,8 @@
 * [报表导出](https://github.com/never615/laravel-admin-enhance/wiki/%E6%8A%A5%E8%A1%A8%E5%AF%BC%E5%87%BA)
 * [数据导入](https://github.com/never615/laravel-admin-enhance/wiki/%E6%95%B0%E6%8D%AE%E5%AF%BC%E5%85%A5)
 * [其他](https://github.com/never615/laravel-admin-enhance/wiki/%E5%85%B6%E4%BB%96)
-* [TODO](https://github.com/never615/laravel-admin-enhance/wiki/TODO)
+
+### TODO
+* 新增的扩展移入一个独立的库,按照laravel-admin的扩展规则编写
+* 报表导出的数据服务器(或七牛等第三方存储)会保存一份,然后有个报表导出管理,可以查看下载导出记录.
+* 实现https://github.com/z-song/laravel-admin/issues/2648
