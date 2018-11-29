@@ -1,5 +1,6 @@
 ### **[Home](https://github.com/never615/laravel-admin-enhance/wiki)**
 **[安装](https://github.com/never615/laravel-admin-enhance/wiki/%E5%AE%89%E8%A3%85)**
+---
 **[多级主体支持](https://github.com/never615/laravel-admin-enhance/wiki/%E5%A4%9A%E7%BA%A7%E4%B8%BB%E4%BD%93%E6%94%AF%E6%8C%81)**
 **[新增扩展说明](https://github.com/never615/laravel-admin-enhance/wiki/%E6%96%B0%E5%A2%9E%E6%89%A9%E5%B1%95%E8%AF%B4%E6%98%8E)**
 **[权限及校验](https://github.com/never615/laravel-admin-enhance/wiki/%E6%9D%83%E9%99%90%E5%8F%8A%E6%A0%A1%E9%AA%8C)**
