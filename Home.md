@@ -9,11 +9,12 @@
 * 数据导入功能
 * 支持管理端账户使用laravel-passport授权登录和调用api(文档待完善),支持管理端账号绑定微信
 * 顶部导航栏支持添加快捷访问菜单,在主体管理中配置
+* 报表导出的数据服务器(或七牛等第三方存储)会保存一份,然后有个报表导出管理,可以查看下载导出记录.
+* 实现https://github.com/z-song/laravel-admin/issues/2648
 
 ***
 
-
 ### TODO
 * 导入模块编写单独的laravel-admin扩展库
-* 报表导出的数据服务器(或七牛等第三方存储)会保存一份,然后有个报表导出管理,可以查看下载导出记录.
-* 实现https://github.com/z-song/laravel-admin/issues/2648
+
+
