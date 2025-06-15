@@ -1,3 +1,11 @@
+The **laravel-admin-enhance** package enables you to create a centralized administrative backend shared across multiple projects while supporting hierarchical management for different projects. 
+
+### Key Features:
+1. **Shared Admin Panel**: Build a unified management interface that can be reused across multiple Laravel applications.
+2. **Hierarchical Project Management**: Define parent-child relationships between different projects, allowing centralized control and data isolation.
+
+This extension enhances the flexibility of [Laravel-Admin](https://github.com/z-song/laravel-admin) by adding cross-project management capabilities, making it ideal for enterprise-level applications with complex organizational structures.
+
 * [Home](https://github.com/never615/laravel-admin-enhance/wiki)
 * [安装](https://github.com/never615/laravel-admin-enhance/wiki/%E5%AE%89%E8%A3%85)
 * [多级主体支持](https://github.com/never615/laravel-admin-enhance/wiki/%E5%A4%9A%E7%BA%A7%E4%B8%BB%E4%BD%93%E6%94%AF%E6%8C%81)
